@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+resp_timer.db
+portable_state.json

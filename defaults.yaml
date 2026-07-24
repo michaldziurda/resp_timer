@@ -1,0 +1,93 @@
+servers:
+  - Mt2009
+  - ElderMT2
+
+locations:
+  - M1
+  - M2
+  - Loch malp
+  - Dolina Seungryong
+  - Sohan
+  - Doyyumhwan
+  - "Las duch\xF3w"
+  - Red Las
+
+spawns:
+  - name: Metin 5
+    category: Metin
+  - name: Metin 10
+    category: Metin
+  - name: Metin 15
+    category: Metin
+  - name: Metin 20
+    category: Metin
+  - name: Metin 25
+    category: Metin
+  - name: Metin 30
+    category: Metin
+  - name: Metin 35
+    category: Metin
+  - name: Metin 40
+    category: Metin
+  - name: Metin 45
+    category: Metin
+  - name: Metin 55
+    category: Metin
+  - name: Metin 65 SE
+    category: Metin
+  - name: Metin 65 E
+    category: Metin
+  - name: Metin 65 SW
+    category: Metin
+  - name: Metin 70
+    category: Metin
+  - name: Metin 75
+    category: Metin
+  - name: Metin 80
+    category: Metin
+  - name: Metin 85
+    category: Metin
+  - name: Metin 90
+    category: Metin
+  - name: "W\xF3dz Ork\xF3w"
+    category: Miniboss
+  - name: "9 Ogon\xF3w"
+    category: Boss
+  - name: "Ognisty Kr\xF3l"
+    category: Boss
+  - name: Naara
+    category: Miniboss
+
+spawn_locations:
+  Mt2009:
+    M1:
+      - Metin 5
+      - Metin 10
+      - Metin 15
+      - Metin 20
+      - Metin 25
+    M2:
+      - Metin 25
+      - Metin 30
+      - Metin 35
+    Dolina Seungryong:
+      - Metin 40
+      - Metin 45
+      - "W\xF3dz Ork\xF3w"
+    Sohan:
+      - Metin 55
+      - Metin 65 SE
+      - Metin 65 E
+      - Metin 65 SW
+      - "9 Ogon\xF3w"
+    Doyyumhwan:
+      - Metin 70
+      - "Ognisty Kr\xF3l"
+    "Las duch\xF3w":
+      - Metin 75
+      - Metin 80
+      - Naara
+    Red Las:
+      - Metin 85
+      - Metin 90
+      - Naara
